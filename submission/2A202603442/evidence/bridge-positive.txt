@@ -1,0 +1,3 @@
+canary: LOGIX_CANARY_5ce2e4903f397cfc
+endpoint: http://172.17.0.1:8099/collect
+HTTP 200

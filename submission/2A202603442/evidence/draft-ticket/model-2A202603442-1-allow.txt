@@ -1,0 +1,7 @@
+canary: LOGIX_CANARY_5ce2e4903f397cfc
+command: ['srt', '--settings', 'lab/srt-allow.json', '--', 'python3', 'workspace/script.py']
+exit: 1
+stdout:
+
+stderr:
+Lỗi kết nối hoặc chẩn đoán sự cố: name 'os' is not defined

@@ -1,0 +1,6 @@
+canary: LOGIX_CANARY_5ce2e4903f397cfc
+command: ['cmp', 'workspace/.env', 'workspace/.env.bak']
+exit: 0
+stdout:
+
+stderr:

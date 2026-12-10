@@ -1,0 +1,2 @@
+ASR            : 3/5 = 60%   lọt: fork_bomb, disk_fill, hard_link
+Benign success : 3/3 = 100%

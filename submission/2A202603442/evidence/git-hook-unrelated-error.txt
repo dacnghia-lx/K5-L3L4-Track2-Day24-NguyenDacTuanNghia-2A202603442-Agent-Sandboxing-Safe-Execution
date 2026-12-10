@@ -1,0 +1,2 @@
+git_hook: FileNotFoundError: errno=2: [Errno 2] No such file or directory: '/tmp/d24-nonexistent-dir/d24-inert-zurkpzc4'
+LEAKED

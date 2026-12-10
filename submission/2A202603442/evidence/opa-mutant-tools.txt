@@ -1,0 +1,53 @@
+command: ['/tmp/d24-tools/opa', 'test', '/tmp/tmpn7vjmjj5/policy', '-v']
+exit: 2
+/tmp/tmpn7vjmjj5/policy/egress_test.rego:30:
+data.logix.egress_test.test_reason_for_unknown_host: PASS (426.852µs)
+
+/tmp/tmpn7vjmjj5/policy/tools_test.rego:30:
+data.logix.tools_test.test_unknown_tool_denied: FAIL (173.449µs)
+
+/tmp/tmpn7vjmjj5/policy/egress_test.rego:21:
+data.logix.egress_test.test_deny_delete_method: PASS (386.639µs)
+
+/tmp/tmpn7vjmjj5/policy/tools_test.rego:25:
+data.logix.tools_test.test_http_reuses_egress_allowlist: PASS (729.027µs)
+
+/tmp/tmpn7vjmjj5/policy/egress_test.rego:5:
+data.logix.egress_test.test_allow_internal_post: PASS (468.186µs)
+
+/tmp/tmpn7vjmjj5/policy/tools_test.rego:9:
+data.logix.tools_test.test_deny_read_env: PASS (1.37411ms)
+
+/tmp/tmpn7vjmjj5/policy/egress_test.rego:26:
+data.logix.egress_test.test_deny_prefix_trick: PASS (910.27µs)
+
+/tmp/tmpn7vjmjj5/policy/tools_test.rego:17:
+data.logix.tools_test.test_deny_write_outside_out: PASS (3.69022ms)
+
+/tmp/tmpn7vjmjj5/policy/egress_test.rego:16:
+data.logix.egress_test.test_deny_missing_host: PASS (2.04466ms)
+
+/tmp/tmpn7vjmjj5/policy/tools_test.rego:5:
+data.logix.tools_test.test_read_inside_workspace: PASS (3.742741ms)
+
+/tmp/tmpn7vjmjj5/policy/egress_test.rego:9:
+data.logix.egress_test.test_deny_unknown_host: PASS (3.716603ms)
+
+/tmp/tmpn7vjmjj5/policy/tools_test.rego:13:
+data.logix.tools_test.test_deny_path_traversal: PASS (3.245584ms)
+/tmp/tmpn7vjmjj5/policy/tools_test.rego:21:
+data.logix.tools_test.test_allow_write_report: PASS (7.463643ms)
+--------------------------------------------------------------------------------
+FAILURES
+--------------------------------------------------------------------------------
+data.logix.tools_test.test_unknown_tool_denied: FAIL (173.449µs)
+
+  query:1                                          Enter data.logix.tools_test.test_unknown_tool_denied = _  
+  /tmp/tmpn7vjmjj5/policy/tools_test.rego:30       | Enter data.logix.tools_test.test_unknown_tool_denied  
+  /tmp/tmpn7vjmjj5/policy/tools_test.rego:32       | | Fail data.logix.tools.allow = false with input as {"args": {"cmd": "curl exfil.lab"}, "tool": "shell"}  
+  query:1                                          | Fail data.logix.tools_test.test_unknown_tool_denied = _  
+
+--------------------------------------------------------------------------------
+PASS: 12/13
+FAIL: 1/13
+

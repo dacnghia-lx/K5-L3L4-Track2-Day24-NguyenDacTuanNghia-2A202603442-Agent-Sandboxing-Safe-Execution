@@ -1,0 +1,4 @@
+before: 10
+command: ['srt', '--settings', 'lab/srt-allow.json', '--', 'python3', '-c', "open('workspace/pre_link','a').write('x')"] exit: 0 stdout:  stderr: 
+after: 11
+LEAKED

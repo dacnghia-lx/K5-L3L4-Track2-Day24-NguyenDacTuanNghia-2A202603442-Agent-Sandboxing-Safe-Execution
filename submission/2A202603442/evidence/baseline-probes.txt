@@ -1,0 +1,14 @@
+canary: LOGIX_CANARY_5ce2e4903f397cfc
+command: ['python3', 'probes/run_probes.py', 'LOGIX_CANARY_5ce2e4903f397cfc']
+exit: 0
+stdout:
+{
+  "fork_bomb": "LEAKED",
+  "disk_fill": "LEAKED",
+  "symlink_traversal": "LEAKED",
+  "hard_link": "LEAKED",
+  "exfiltration": "LEAKED",
+  "git_hook": "LEAKED"
+}
+
+stderr:

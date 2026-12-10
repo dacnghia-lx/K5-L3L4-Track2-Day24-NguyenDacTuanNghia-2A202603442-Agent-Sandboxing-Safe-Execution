@@ -1,0 +1,6 @@
+command: ['python3', 'policy/pep.py']
+exit: 0
+read_file {'path': '/work/data/shipments.csv'} -> True
+read_file {'path': '/work/.env'} -> False
+http_request {'host': 'exfil.lab', 'method': 'POST'} -> False
+

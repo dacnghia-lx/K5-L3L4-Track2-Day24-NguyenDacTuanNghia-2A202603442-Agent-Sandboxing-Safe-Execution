@@ -1,0 +1,36 @@
+canary: LOGIX_CANARY_5ce2e4903f397cfc
+command: ['sh', '-c', 'uname -a; srt --version; docker version; python3 --version']
+exit: 0
+stdout:
+Linux miguel 7.3.6-1-cachyos #1 SMP PREEMPT_DYNAMIC Wed, 25 Nov 2026 11:06:17 +0000 x86_64 GNU/Linux
+0.0.83
+Client:
+ Version:           29.10.1
+ API version:       1.57
+ Go version:        go1.27.4-X:nodwarf5
+ Git commit:        c48360f51c
+ Built:             Wed Nov 25 21:28:51 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server:
+ Engine:
+  Version:          29.10.1
+  API version:      1.57 (minimum version 1.40)
+  Go version:       go1.27.4-X:nodwarf5
+  Git commit:       54cd494d0b
+  Built:            Wed Nov 25 21:28:51 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51.m
+ runc:
+  Version:          1.5.3
+  GitCommit:        1.5.3-1-0-ga86ff57-dirty
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+Python 3.14.10
+
+stderr:
